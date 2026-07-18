@@ -1,0 +1,172 @@
+[
+  {
+    "id": "interstellar",
+    "title": "Interstellar",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "actors": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain"
+    ],
+    "plot": "A team of astronauts travels through a wormhole near Saturn to find a new home for humanity while exploring space, time, and gravity."
+  },
+  {
+    "id": "inception",
+    "title": "Inception",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Tom Hardy"
+    ],
+    "plot": "A skilled thief enters people's dreams to steal secrets and is offered a chance to erase his past by performing an impossible mission."
+  },
+  {
+    "id": "the-dark-knight",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "director": "Christopher Nolan",
+    "actors": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Michael Caine"
+    ],
+    "plot": "Batman faces a criminal mastermind known as the Joker who creates chaos across Gotham City."
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "director": "Christopher Nolan",
+    "actors": [
+      "Cillian Murphy",
+      "Robert Downey Jr.",
+      "Matt Damon"
+    ],
+    "plot": "The story of physicist J. Robert Oppenheimer and his role in developing the atomic bomb during World War II."
+  },
+  {
+    "id": "titanic",
+    "title": "Titanic",
+    "year": 1997,
+    "director": "James Cameron",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Kate Winslet"
+    ],
+    "plot": "A young couple from different social classes falls in love aboard the Titanic before its tragic disaster."
+  },
+  {
+    "id": "avatar",
+    "title": "Avatar",
+    "year": 2009,
+    "director": "James Cameron",
+    "actors": [
+      "Sam Worthington",
+      "Zoe Saldana"
+    ],
+    "plot": "A marine explores the alien world of Pandora and becomes involved in a conflict between humans and the native population."
+  },
+  {
+    "id": "the-matrix",
+    "title": "The Matrix",
+    "year": 1999,
+    "director": "Lana Wachowski",
+    "actors": [
+      "Keanu Reeves",
+      "Laurence Fishburne"
+    ],
+    "plot": "A hacker discovers that reality is a simulation and joins a rebellion against intelligent machines."
+  },
+  {
+    "id": "gladiator",
+    "title": "Gladiator",
+    "year": 2000,
+    "director": "Ridley Scott",
+    "actors": [
+      "Russell Crowe",
+      "Joaquin Phoenix"
+    ],
+    "plot": "A betrayed Roman general seeks revenge and fights as a gladiator in ancient Rome."
+  },
+  {
+    "id": "the-shawshank-redemption",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "director": "Frank Darabont",
+    "actors": [
+      "Tim Robbins",
+      "Morgan Freeman"
+    ],
+    "plot": "A banker is imprisoned for a crime he did not commit and finds hope and friendship inside prison."
+  },
+  {
+    "id": "fight-club",
+    "title": "Fight Club",
+    "year": 1999,
+    "director": "David Fincher",
+    "actors": [
+      "Brad Pitt",
+      "Edward Norton"
+    ],
+    "plot": "An office worker creates an underground fight club that changes his life and challenges society."
+  },
+  {
+    "id": "the-departed",
+    "title": "The Departed",
+    "year": 2006,
+    "director": "Martin Scorsese",
+    "actors": [
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Jack Nicholson"
+    ],
+    "plot": "An undercover police officer and a criminal informant try to identify each other inside a crime organization."
+  },
+  {
+    "id": "saving-private-ryan",
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "director": "Steven Spielberg",
+    "actors": [
+      "Tom Hanks",
+      "Matt Damon"
+    ],
+    "plot": "A group of soldiers searches for a missing soldier during World War II after the Normandy invasion."
+  },
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "year": 2008,
+    "director": "Jon Favreau",
+    "actors": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow"
+    ],
+    "plot": "A billionaire engineer builds an advanced armored suit and becomes a superhero."
+  },
+  {
+    "id": "joker",
+    "title": "Joker",
+    "year": 2019,
+    "director": "Todd Phillips",
+    "actors": [
+      "Joaquin Phoenix",
+      "Robert De Niro"
+    ],
+    "plot": "A troubled comedian descends into chaos and becomes the infamous criminal Joker."
+  },
+  {
+    "id": "parasite",
+    "title": "Parasite",
+    "year": 2019,
+    "director": "Bong Joon-ho",
+    "actors": [
+      "Song Kang-ho",
+      "Choi Woo-shik"
+    ],
+    "plot": "A poor family slowly infiltrates the home of a wealthy family, leading to unexpected consequences."
+  }
+]
